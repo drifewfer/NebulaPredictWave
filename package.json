@@ -1,0 +1,20 @@
+{
+  "name": "nebula-predict-wave",
+  "version": "1.0.0",
+  "description": "User-driven wave prediction pool with encrypted stakes using Zama FHE",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.cjs --network sepolia",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0",
+    "dotenv": "^16.4.0"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "^0.9.1",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.4"
+  }
+}
